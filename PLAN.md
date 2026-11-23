@@ -719,3 +719,12 @@ Cài đặt (Tab / ⚙) có thêm 2 nút. Lưu trong `settings.keys` và `settin
 - Tốc độ NPC = tốc độ đi bộ của người chơi (`PLAYER_SPEED` 72 px/s), không tăng tốc khi "trễ giờ"; nhịp bước chân khớp người chơi (8 khung/giây).
 
 - Dân làng trồng trọt theo thứ tự thật: cuốc xong **toàn bộ thửa ruộng** rồi mới bắt đầu gieo hạt (`sowingOpen` trong `systems/npc/field.ts` đòi không còn ô UNTILLED).
+
+## Kế hoạch: công trình khu làng và khu phố (yêu cầu 2026-11-22)
+
+Nguồn: bảng công trình của người dùng (cột Làng, Làng 2, Phố). Hình cần vẽ: `Assets.md` mục 4.
+
+- [ ] **Khu làng:** không phân biệt làng 1 / làng 2. Mọi khu làng có đủ: tạp hóa, chợ dân sinh, hạt giống, phân bón, thức ăn chăn nuôi, thuốc thú y, quần áo (tiệm may), điện nước, vật liệu xây dựng, bưu điện văn hóa xã, nhà văn hóa, trạm y tế.
+- [ ] **Khu phố:** mỗi góc của mỗi tỉnh có một khu phố với đủ 15 công trình: tạp hóa, chợ dân sinh (nhà lồng chợ), hạt giống, phân bón, thức ăn chăn nuôi, thú y, chợ gia súc, chợ thủy sản, quần áo, thể thao, điện nước, vật liệu xây dựng, bưu điện, ngân hàng, công viên; thêm nhà phố ở, vỉa hè, đường nhựa, đèn đường, cột điện.
+- [ ] Đổi lại quyết định cũ (ASSET_LIST mục 12 cố ý bỏ bưu điện, dãy nhà phố): phố là khu riêng ở góc tỉnh, làng vẫn giữ chất làng quê.
+- [ ] Chờ người dùng gen hình xong mới đặt lên bản đồ và mở các cửa hàng mới.
